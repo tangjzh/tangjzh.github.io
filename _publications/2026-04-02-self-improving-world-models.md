@@ -5,8 +5,8 @@ category: conferences
 permalink: /publication/2026-04-02-self-improving-world-models
 excerpt: 'A self-improving framework (World Action Verifier) that decomposes action-conditioned prediction into state plausibility and action reachability, exploiting forward–inverse asymmetry for verification and data-efficient world-model learning.'
 date: 2026-04-02
-venue: 'ICLR 2026 Workshop on Recursive Self-Improvement (Spotlight)'
-venue_badge: 'ICLR 2026'
+venue: 'NeurIPS 2026; Outstanding Paper at the ICLR 2026 Workshop on World Models'
+venue_badge: 'NeurIPS 2026'
 authors:
   - name: 'Y. Liu'
   - name: 'L. Kong'
@@ -29,5 +29,5 @@ links:
     url: https://openreview.net/forum?id=ajcjip0yFR
   - label: Project page
     url: https://world-action-verifier.github.io/
-citation: 'Y. Liu, L. Kong, F. Feng, W. Lu, J. Tang, X. Zhang, K. Zhang, K. Murphy, Y. Du, and C. Finn. (2026). &quot;Self-Improving World Models via Asymmetric Forward-Inverse Consistency.&quot; <i>ICLR 2026 Workshop on Recursive Self-Improvement (RSI)</i>, Spotlight.'
+citation: 'Y. Liu, L. Kong, F. Feng, W. Lu, J. Tang, X. Zhang, K. Zhang, K. Murphy, Y. Du, and C. Finn. (2026). &quot;Self-Improving World Models via Asymmetric Forward-Inverse Consistency.&quot; <i>Advances in Neural Information Processing Systems (NeurIPS)</i>. Outstanding Paper, ICLR 2026 Workshop on World Models.'
 ---
